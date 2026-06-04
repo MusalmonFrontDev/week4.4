@@ -1,0 +1,37 @@
+https://backendaijob-1.onrender.com/api/Job
+
+
+
+{
+  "title": "string",
+  "description": "string",
+  "location": "string",
+  "employmentType": "string",
+  "experienceLevel": "string",
+  "salary": "string",
+  "organizationId": 0
+}
+curl -X 'POST' \
+  'https://backendaijob-1.onrender.com/api/Job' \
+  -H 'accept: */*' \
+  -H 'Content-Type: application/json' \
+  -d '{
+  "title": "string",
+  "description": "string",
+  "location": "string",
+  "employmentType": "string",
+  "experienceLevel": "string",
+  "salary": "string",
+  "organizationId": 0
+}'
+Request URL
+https://backendaijob-1.onrender.com/api/Job
+
+
+https://backendaijob-1.onrender.com/api/Job/paged?title=s&location=s
+
+https://backendaijob-1.onrender.com/api/Job/search?title=s&location=s
+
+https://backendaijob-1.onrender.com/api/Job/by-organization/7
+
+https://backendaijob-1.onrender.com/api/Job/7
